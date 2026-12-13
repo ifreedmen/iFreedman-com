@@ -1,0 +1,407 @@
+{
+  "manifest_version": "IF-CAV-001-assets-0.2",
+  "integrity_method": "SHA256 over raw file bytes",
+  "independent_verification": "NOT_PERFORMED",
+  "license_status": "PENDING_FINAL_RIGHTS_REVIEW",
+  "assets": [
+    {
+      "path": "public/README_PUBLIC.txt",
+      "sha256": "2c9753d893adc72fb83d27d32cf69ac6667bd7c58fa1f339894bff7075cd9fdd",
+      "bytes": 297,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/assets/app.js",
+      "sha256": "cd671018cea78f3e27f21b92d432d6a9c08ed6ace2577cf03c44de249cebf7f1",
+      "bytes": 11034,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/assets/press.js",
+      "sha256": "2395bc311c74047588b142d23070596920ddfee30e37c316a3b73d6bb2d23726",
+      "bytes": 2892,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/assets/site.css",
+      "sha256": "e254f011d2c45385bb29106cd5f137a74d2ace4759e842c82f66bae8e07f14eb",
+      "bytes": 12525,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "d134dfc85ca826388769572e3082eb54cededc50c29b86b6a31c37d8fe673cac",
+      "bytes": 16796,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/00-ifreedmen-business.png",
+      "sha256": "06eddd93a1907a6f7bf51d62e75f4e5a31b9c55b839ab278b44c9fe7f3443178",
+      "bytes": 40368,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/00-ifreedmen-business.svg",
+      "sha256": "12f8cf0eac0f7660a8d6e27679923dbb4a89f6770c9c44d104bdca3fa47efa84",
+      "bytes": 1505,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/00-ifreedmen-poster.svg",
+      "sha256": "7e7b789a9d6e8a140da45e3615c65af326ae00384f8c17ca967e9df81e0b9e64",
+      "bytes": 2158,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/00-ifreedmen-social.svg",
+      "sha256": "10b606ba473821ecc1fe2a4154fc5b5746654009b97299c2b2806ae584a42e65",
+      "bytes": 1898,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/01-seminerd-business.png",
+      "sha256": "8d0384ff9ca87709e29241bc612aeaefc1c3ee5c8baa356ec29bcc1acc5a9cc9",
+      "bytes": 44111,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/01-seminerd-business.svg",
+      "sha256": "f78b754f840d8bc78d64642ed703430fb26e103732e9edb3696563e4373967b6",
+      "bytes": 1503,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/01-seminerd-poster.svg",
+      "sha256": "2bb35f6c7cfe0d1e89fde0d604d35c764e968ee410278858c4b29e37a4210ef0",
+      "bytes": 2156,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/01-seminerd-social.svg",
+      "sha256": "7b147d0b684178f9bc9d1e647ea096ae45ec8ffcb2453fa5635534730da5b078",
+      "bytes": 1896,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/02-boltbolt-tech--business.png",
+      "sha256": "1d418f579604d78009720b34ca89aa65ef097d714f8c811d593d19a3bbdb4d18",
+      "bytes": 42955,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/02-boltbolt-tech--business.svg",
+      "sha256": "2ed1f9bc4abf5e33ab4c4a80306edfd89f129b87a6ca87f5505b7fdc4285c658",
+      "bytes": 1519,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/02-boltbolt-tech--poster.svg",
+      "sha256": "777c0cb6132ac9a2cf74f7f0142688a2a1cee58365e62aa1d0771b725f5dbaf4",
+      "bytes": 2172,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/02-boltbolt-tech--social.svg",
+      "sha256": "a42ab2423aefa5e58c4834572642d06c54855ef2541511b6496c5d202d77698b",
+      "bytes": 1912,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/03-voltron-noir-business.png",
+      "sha256": "9de920265a2e1d6453277e866b6c68d40bf11416cb33f75ab0695ddb48c587e9",
+      "bytes": 43769,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/03-voltron-noir-business.svg",
+      "sha256": "f4c3c3107d640455d048c8b08e12e10109610c4de50a0478d6921465f6529fb8",
+      "bytes": 1511,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/03-voltron-noir-poster.svg",
+      "sha256": "acc561e1d18ff80332c3b676aa980949942a1d90172021cdf94c3db9de49dcf2",
+      "bytes": 2164,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/03-voltron-noir-social.svg",
+      "sha256": "422bdf6012b6c98719719f3487c4977769956b1932e53bd1332e3ba5b9d89087",
+      "bytes": 1904,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/04-the-independent-freedman-business.png",
+      "sha256": "489c3dab270e6ac7f5770ce6ba267b6352c8f803d2640ff3f110b213bae7e164",
+      "bytes": 48080,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/04-the-independent-freedman-business.svg",
+      "sha256": "75068df384b4fda12a00ea38fb0cd795162937c442de99fdd7d0a6adf8e92a24",
+      "bytes": 1535,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/04-the-independent-freedman-poster.svg",
+      "sha256": "4af2012ef031ca94fe57394cf72067c373c2cda8072a9bf2c9266e62367504e1",
+      "bytes": 2188,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/04-the-independent-freedman-social.svg",
+      "sha256": "f04839132737749c27da016dc74476dfd4719ae909657c656b9f256da5373a51",
+      "bytes": 1928,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/05-ifire-business.png",
+      "sha256": "f2f8eeeac79ce050b3de8f379fbef6a2b425faf22c38822f638e6a0ad0854c04",
+      "bytes": 40704,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/05-ifire-business.svg",
+      "sha256": "6b567a23becc5879a2441cb9352614a97021e7731683bb4e46017228ddc30ced",
+      "bytes": 1497,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/05-ifire-poster.svg",
+      "sha256": "ecd5088811a095c6aec8e6b08b7ca65d5b8b5b672ec3afa3551be49def41c1c6",
+      "bytes": 2150,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/05-ifire-social.svg",
+      "sha256": "04ac59292686808ea15175913a1b8d9f0f823d2e414f3693ff690010cd6f03bb",
+      "bytes": 1890,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/06-deepai-logistics-business.png",
+      "sha256": "dd4886bae27bf15e0d7d529aa24973d9605406b73c19a1a631fa9a9f4bfb5594",
+      "bytes": 46467,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/06-deepai-logistics-business.svg",
+      "sha256": "3a43c0b0846664c8f2dd5cbf78e0286019b2f9dc63d6e33eb36e61d8e8d0c7a5",
+      "bytes": 1519,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/06-deepai-logistics-poster.svg",
+      "sha256": "fc2fb2b6b8b188ee77f602b419f398bd5b3dcd2e654b4887312b8e812650d225",
+      "bytes": 2172,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/06-deepai-logistics-social.svg",
+      "sha256": "f847396b5092c33e082a7483a12d30c73f2dd8a681100cacc970318cb9de6884",
+      "bytes": 1912,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/07-40-acres---a-backhoe-business.png",
+      "sha256": "cea27e09368b51947bd1ff7a570035e5c7017435967b48c16c5d3c9d64e8dd31",
+      "bytes": 49469,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/07-40-acres---a-backhoe-business.svg",
+      "sha256": "dfab6fbbd2865462feb6503f1dbae30bf881d4d7267b1b97083fa352ee4f95ce",
+      "bytes": 1535,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/07-40-acres---a-backhoe-poster.svg",
+      "sha256": "91dd0e0c0551431fcd14063076a89b39c350b712c35ead90609318856ea98675",
+      "bytes": 2188,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/07-40-acres---a-backhoe-social.svg",
+      "sha256": "734fdf5afc1a656fc6df153dd69bb4894a96117dbf6c61a699b31ceebec69d4b",
+      "bytes": 1928,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/08-funding-forward--business.png",
+      "sha256": "193710225d633667af3ceea83b52f5d908653b433ae7e7afd4c6c830f3e25f13",
+      "bytes": 47596,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/08-funding-forward--business.svg",
+      "sha256": "a94432aca097758d2f98bd6f02d951c638f8e09777984c26fedfcb594ac8bdfd",
+      "bytes": 1523,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/08-funding-forward--poster.svg",
+      "sha256": "dadbb4343b80278e773ebbfa9fe99a72396f70bc6576bc5b111cf5f6581c382a",
+      "bytes": 2176,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/08-funding-forward--social.svg",
+      "sha256": "9d0b861b5e24bc806f40c173624f874c05a01acfdc05c092a9b62e83fb3d220f",
+      "bytes": 1916,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/09-blacque-tech-business.png",
+      "sha256": "df0e36cae80dddd573ac995a58cf015e193f2efd1bb8d64845b6d73368e9ea1f",
+      "bytes": 40372,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/09-blacque-tech-business.svg",
+      "sha256": "2584725d1f447a5b682e2b455b59e3206799099b9e47272c76f037453a728e15",
+      "bytes": 1511,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/09-blacque-tech-poster.svg",
+      "sha256": "6c90b467ecc0669f2db2811768bee4b23b707c33e55915a342b577f8f5d30c80",
+      "bytes": 2164,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/09-blacque-tech-social.svg",
+      "sha256": "6a04dd5075d8a30aa83c3ff83a595b8ab8fd653f1e7cc0a8928459d7c6be7ec2",
+      "bytes": 1904,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/brand-samples/sample-reconstruction-register.json",
+      "sha256": "0ff384185af0429822980a67f080e948a5be654ab9e3ae6cab2e2534a5e23203",
+      "bytes": 17470,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/00-ifreedmen.svg",
+      "sha256": "cdcb9f340a7b4e331e3a779b301234f0be2044318ced5fef40487b7e35c2d801",
+      "bytes": 3152,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/01-seminerd.svg",
+      "sha256": "064cda7f81f17445cd81a377313ca24ca5df08914b917b72e2ecb1e4848d630b",
+      "bytes": 3139,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/02-boltbolt-tech.svg",
+      "sha256": "5b7f4a66930001b0b5740f70bf608bf2a1bd84718ef0707171ed4f38c609bc4c",
+      "bytes": 3153,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/03-voltron-noir.svg",
+      "sha256": "ba78373bd7573706bc3551d2efd9eba6ff1a4db06aa5179a8fc2cb869215e40f",
+      "bytes": 3142,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/04-the-independent-freedman.svg",
+      "sha256": "faa20490616cbde8f6e94676b52a89d6629f2e02c5b7cf73a65c778ef518bc78",
+      "bytes": 3176,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/05-ifire.svg",
+      "sha256": "30c32396b99120fc5c321c139800caaa3ffad57205b2d61694236d202382e822",
+      "bytes": 3132,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/06-deepai-logistics.svg",
+      "sha256": "1c67c52045f1b740d19870529743ea2604a4ead0308e86a82c76e117bac70f29",
+      "bytes": 3149,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/07-40-acres-a-backhoe.svg",
+      "sha256": "6b2e4fe42c878439900e0ec0bc464052097616a21b8f9a55c6868bf81775cdd2",
+      "bytes": 3174,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/08-funding-forward.svg",
+      "sha256": "b877d10f23a541700f8d0dd8a519018e096267c189403ed4231c7e9a76e72a3c",
+      "bytes": 3167,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/media/product-concepts/09-blacque-tech.svg",
+      "sha256": "f867bb381f5e628d99d9d5960a3788dea3341e18b77f6891e26d6a10a3957366",
+      "bytes": 3140,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/press-kit.html",
+      "sha256": "d6af7f9295be096546d2cb9e7fadd7f568dfb0682061a0351a0f7b717b8969fd",
+      "bytes": 11751,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    }
+  ]
+}

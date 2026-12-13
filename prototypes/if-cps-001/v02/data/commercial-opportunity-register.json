@@ -1,0 +1,54 @@
+{
+  "edition": "2026-12-12",
+  "valuation_model": "NONE_VERIFIED",
+  "opportunities": [
+    {
+      "sector": "creative production",
+      "potential_product": "Web, stationery, product and campaign kits",
+      "maturity": "DEMONSTRATED_PROTOTYPE",
+      "blocker": "Pricing, customers, license and refund terms not verified."
+    },
+    {
+      "sector": "gaming / software",
+      "potential_product": "PC diagnostic/revamp, streaming packs, app comparisons",
+      "maturity": "RESEARCH_AND_DESIGN",
+      "blocker": "No host performance uplift, client sales or game platform agreement verified."
+    },
+    {
+      "sector": "education and genealogy",
+      "potential_product": "Digital curricula, archival publishing, classroom services",
+      "maturity": "BUSINESS_CONCEPT",
+      "blocker": "Source and rights review required; no accredited institution claim."
+    },
+    {
+      "sector": "commerce and regalia",
+      "potential_product": "Brand collections, e-commerce and fulfillment",
+      "maturity": "BUSINESS_CONCEPT",
+      "blocker": "TikTok selling approval user-reported, actual catalog/access/fulfillment unverified."
+    },
+    {
+      "sector": "land and agriculture",
+      "potential_product": "Educational acquisition roadmaps and application evidence management",
+      "maturity": "RESEARCH",
+      "blocker": "No land award or grant eligibility guaranteed."
+    },
+    {
+      "sector": "enterprise AI and data",
+      "potential_product": "Capability discovery, resource evaluation, evidence and recovery",
+      "maturity": "ENGINEERING_REVIEW",
+      "blocker": "Independent certification and client security required."
+    },
+    {
+      "sector": "logistics and operations",
+      "potential_product": "Inventory workflows, continuity dashboards and recovery planning",
+      "maturity": "RESEARCH",
+      "blocker": "Synthetic interfaces only; no live routing/customer operation."
+    },
+    {
+      "sector": "economic administration",
+      "potential_product": "Ledger research, grants discovery and compliance workflows",
+      "maturity": "RESEARCH",
+      "blocker": "No banking, taxation, securities, custody, transaction authority."
+    }
+  ]
+}

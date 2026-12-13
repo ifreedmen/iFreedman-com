@@ -1,0 +1,273 @@
+{
+  "version": "IF-CPS-001-v0.1",
+  "edition": "2026-12-12",
+  "stage": "CREATIVE_PREVIEW",
+  "brands": [
+    {
+      "slug": "ifreedmen",
+      "eyebrow": "the institution",
+      "description": "digital infrastructure, education, commerce and ownership",
+      "id": "00",
+      "applications": "Institutional design, digital hub, integration pathways",
+      "primary": "#00B58A",
+      "secondary": "#D5A95B",
+      "dark": "#081C1B",
+      "stage": "concept"
+    },
+    {
+      "slug": "seminerd",
+      "eyebrow": "engineering + culture",
+      "description": "technology reviews, gaming, code and desktop productivity",
+      "id": "01",
+      "applications": "PC revamp, developer services, tutorials, subscription evaluation",
+      "primary": "#AD7CFF",
+      "secondary": "#CEFF4A",
+      "dark": "#181024",
+      "stage": "review-stage"
+    },
+    {
+      "slug": "boltbolt tech\u2122",
+      "eyebrow": "the spark",
+      "description": "find useful connections before doing unnecessary work",
+      "id": "02",
+      "applications": "Opportunity discovery, knowledge reuse, grants research",
+      "primary": "#FFE15C",
+      "secondary": "#4168FF",
+      "dark": "#0D1332",
+      "stage": "review-stage"
+    },
+    {
+      "slug": "voltron noir",
+      "eyebrow": "research + evidence",
+      "description": "independent research, reproducible experiments and validation",
+      "id": "03",
+      "applications": "Verification desk, test lab, methods and recovery",
+      "primary": "#FE656B",
+      "secondary": "#CBD5E1",
+      "dark": "#200C18",
+      "stage": "review-stage"
+    },
+    {
+      "slug": "the independent freedman",
+      "eyebrow": "education + heritage",
+      "description": "institutional education, genealogy and economic literacy",
+      "id": "04",
+      "applications": "Education portal, archival products, learning experiences",
+      "primary": "#9C3F5F",
+      "secondary": "#F8E6D4",
+      "dark": "#2A151C",
+      "stage": "concept"
+    },
+    {
+      "slug": "ifire",
+      "eyebrow": "culture + commerce",
+      "description": "regalia, educational products, merchandising",
+      "id": "05",
+      "applications": "Shop fronts, apparel, packaging and brand kits",
+      "primary": "#D97B43",
+      "secondary": "#F4C56C",
+      "dark": "#24150D",
+      "stage": "concept"
+    },
+    {
+      "slug": "deepai logistics",
+      "eyebrow": "movement + resilience",
+      "description": "continuity and operational intelligence research",
+      "id": "06",
+      "applications": "Inventory console, routing concepts, recovery workflows",
+      "primary": "#FF974A",
+      "secondary": "#51C8DC",
+      "dark": "#10212E",
+      "stage": "research"
+    },
+    {
+      "slug": "40 acres & a backhoe",
+      "eyebrow": "land + opportunity",
+      "description": "land acquisition education, documentation and development",
+      "id": "07",
+      "applications": "Land pathway navigator, guides and progress reports",
+      "primary": "#8CBF75",
+      "secondary": "#F2CA8C",
+      "dark": "#14281F",
+      "stage": "research"
+    },
+    {
+      "slug": "funding forward\u2122",
+      "eyebrow": "economic infrastructure",
+      "description": "funding research and accountable economic pathways",
+      "id": "08",
+      "applications": "Funding directory, financial education, resource planning",
+      "primary": "#58DDA7",
+      "secondary": "#95B7EE",
+      "dark": "#102423",
+      "stage": "concept"
+    },
+    {
+      "slug": "blacque.tech",
+      "eyebrow": "technology independence",
+      "description": "original technology and digital ownership initiatives",
+      "id": "09",
+      "applications": "Device concepts, identity kits, software surfaces",
+      "primary": "#52BBFF",
+      "secondary": "#D2D8F2",
+      "dark": "#0A0D17",
+      "stage": "concept"
+    }
+  ],
+  "allocation": [
+    [
+      "product mockups & design templates",
+      100
+    ],
+    [
+      "video & motion",
+      100
+    ],
+    [
+      "photography & illustrations",
+      70
+    ],
+    [
+      "wordpress / nexter environments",
+      60
+    ],
+    [
+      "branding & stationery",
+      40
+    ],
+    [
+      "fonts / icons / systems",
+      20
+    ],
+    [
+      "presentations & campaigns",
+      20
+    ],
+    [
+      "research & metadata",
+      20
+    ],
+    [
+      "recovery & temporary space",
+      70
+    ]
+  ],
+  "technology": [
+    {
+      "name": "if-ebd",
+      "purpose": "evidence and reconciliation",
+      "status": "implemented / pilot reported",
+      "disclaimer": "A preserved evidence and recovery protocol; production integration not certified."
+    },
+    {
+      "name": "if-iif",
+      "purpose": "capability discovery",
+      "status": "source observed",
+      "disclaimer": "Capability registry and activation planning source identified; adapter verification pending."
+    },
+    {
+      "name": "iri",
+      "purpose": "resource intelligence",
+      "status": "source observed",
+      "disclaimer": "Decision service available on review branch, independent certification pending."
+    },
+    {
+      "name": "bbstm",
+      "purpose": "institutional graph",
+      "status": "review-stage",
+      "disclaimer": "Release and dependency integration in draft review."
+    },
+    {
+      "name": "boltbolt sparks",
+      "purpose": "reusable opportunity logic",
+      "status": "review-stage",
+      "disclaimer": "Opportunity discovery and recommendation contracts, not autonomous activation."
+    },
+    {
+      "name": "sn11 / miic",
+      "purpose": "communications",
+      "status": "review-stage",
+      "disclaimer": "Authenticated local contracts; live worker-to-worker transport not verified."
+    },
+    {
+      "name": "aroe / ace",
+      "purpose": "resource preservation",
+      "status": "research / prototype",
+      "disclaimer": "Optimization specification and resource monitoring experiments."
+    },
+    {
+      "name": "deepai logistics",
+      "purpose": "continuity operations",
+      "status": "research",
+      "disclaimer": "Planned operational intelligence and continuity services."
+    },
+    {
+      "name": "foh / vtech",
+      "purpose": "interface science",
+      "status": "prototype / review",
+      "disclaimer": "Front-of-house and visual interface handoff research."
+    },
+    {
+      "name": "fp-exp / fp-cap",
+      "purpose": "scientific playground",
+      "status": "synthetic experiments",
+      "disclaimer": "Controlled virtual experiments; no real-world certification inferred."
+    }
+  ],
+  "source_register": [
+    {
+      "repo": "ifreedmen/ifreedmen-founder-intelligence",
+      "path": "companies/ecosystem.md",
+      "blob": "157a5c2980af4170f1fce940997f31b6687f234b",
+      "scope": "company names and operating concepts; explicitly draft"
+    },
+    {
+      "repo": "ifreedmen/ifreedmen-founder-intelligence",
+      "path": "projects/40-acres-and-a-backhoe.md",
+      "blob": "3afa0112fb7b7db0504437cbb3b040f75c057e1f",
+      "scope": "land roadmap concept; no outcomes verified"
+    },
+    {
+      "repo": "ifreedmen/ifreedmen-founder-intelligence",
+      "path": "research/economic-center-capability-register.v0.1.md",
+      "blob": "f8b6a52a36ac38495159eb481f7efa85c2c2d074",
+      "scope": "economic services source register; no real finance activation"
+    },
+    {
+      "repo": "ifreedmen/iFreedman-com",
+      "path": "README.md",
+      "blob": "91b47d72c8c4bdf705faae3c5b6b199f469ec029",
+      "scope": "prior creative suite and official logo requirement"
+    },
+    {
+      "repo": "ifreedmen/fba-community-aid-fu",
+      "path": "IMPLEMENTATION_REGISTER.md",
+      "blob": "7662da8560d65d3f11e1fe968a61130f599d7b63",
+      "scope": "existing implemented/tested and limitations in FBA community aid"
+    },
+    {
+      "repo": "ifreedmen/seminerd-operations",
+      "path": "institutional_intelligence/capabilities.py",
+      "revision": "e0d914a23b4f5a5ca93816c2fb381a427cd15850",
+      "blob": "a3f808b68c08770625bf91af803fa4a51f6fb540",
+      "scope": "IF-IIF source observed"
+    },
+    {
+      "repo": "ifreedmen/seminerd-operations",
+      "path": "institutional_intelligence/decision.py",
+      "revision": "60e2ded01cef3921e5c80495eaf3cf31d385fdd0",
+      "blob": "3e3309870b87f00ea64bf327ab022c4e26048a0f",
+      "scope": "IRI source observed"
+    },
+    {
+      "repo": "ifreedmen/fba-community-aid-fu",
+      "path": "packages/core-runtime/agency-communication.ts",
+      "revision": "94ef7acd5f68460cbcd641dc665f390ecf7e34dc",
+      "blob": "b8575d030727955cf0d3e5eec3b682d1c96f3c53",
+      "scope": "SN11 local communication source observed"
+    }
+  ],
+  "publication_authorized": false,
+  "financial_claims_verified": false,
+  "social_account_access_verified": false
+}
