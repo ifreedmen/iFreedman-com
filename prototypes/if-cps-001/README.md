@@ -21,3 +21,13 @@ Full interactive responsive client headquarters, thirty pre-rendered brand SVG m
 - Public and investor experiences must be separated by real authorization, **not a visual toggle**.
 - IF-EBD evidence: reconstruction is deterministic locally; independent restoration and safe deletion proof are still pending. No asset should be deleted automatically.
 - IF-PR-001: Developed != Demonstrated != Independently Verified != Commercially Available != Research Hypothesis.
+
+## v0.2 direct delivery (2026-12-12, Founder 3–5 Command)
+
+**Actual source implemented and committed on this review branch:** `v02/web/index.html`, `v02/web/press-kit.html`, 30 editable SVG brand samples, ten distinct original synthetic product-interface SVGs, browser creative engine, 500 GB logical vault budget, constrained localhost-only server, guarded Windows vault initialization script, source/rights manifest, and Nexter-compatible WordPress companion plugin source. The WordPress packaging script `node prototypes/if-cps-001/v02/wordpress/build-plugin.cjs` stages public web assets under the plugin's `site/` directory; only then should it be zipped and evaluated in **isolated local** WordPress. GitHub source is not proof of installation.
+
+**Founder governance:** `v02/docs/IF-PR-001.md` distinguishes source code, locally demonstrated prototypes, independently verified technology, commercial availability and research hypotheses. The downloadable working package has 18 locally passing Node tests covering 600 explicit creative combinations, 30 reproducible recipe round-trips, security-bounded preview paths and public/private separation. These tests have not been independently reproduced on the Windows host.
+
+**Protected:** No investment room, social account credentials, real customer records, payment information or financial assumptions were committed to this public review branch. The private investor diligence room and editable decks exist in separately delivered local ChatGPT artifacts, not here. The official logo remains the pre-existing `iFreedmen-logo-official.png` in this repository; design previews must not displace it.
+
+**Not performed:** No host Nexter/WordPress installation, no physical 500 GB allocation, no actual social publication, no production deployment, no protected branch merge or independently certified IF-IIF/IRI/SN11 interoperability. Current business/entity and opportunity claims remain evidence-limited.
