@@ -5,9 +5,23 @@
   "license_status": "PENDING_FINAL_RIGHTS_REVIEW",
   "assets": [
     {
+      "path": "public/README_PUBLIC.txt",
+      "sha256": "2c9753d893adc72fb83d27d32cf69ac6667bd7c58fa1f339894bff7075cd9fdd",
+      "bytes": 297,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
       "path": "public/assets/app.js",
       "sha256": "cd671018cea78f3e27f21b92d432d6a9c08ed6ace2577cf03c44de249cebf7f1",
       "bytes": 11034,
+      "provenance": "IF-CPS-001 original creative design / review-stage",
+      "publication_authorized": false
+    },
+    {
+      "path": "public/assets/press.js",
+      "sha256": "2395bc311c74047588b142d23070596920ddfee30e37c316a3b73d6bb2d23726",
+      "bytes": 2892,
       "provenance": "IF-CPS-001 original creative design / review-stage",
       "publication_authorized": false
     },
@@ -384,8 +398,8 @@
     },
     {
       "path": "public/press-kit.html",
-      "sha256": "bfa52dbe1e66ef36ab6435153cd4c55eaf55d8ace29d082c456f71e4fd6ba7c2",
-      "bytes": 14615,
+      "sha256": "d6af7f9295be096546d2cb9e7fadd7f568dfb0682061a0351a0f7b717b8969fd",
+      "bytes": 11751,
       "provenance": "IF-CPS-001 original creative design / review-stage",
       "publication_authorized": false
     }
