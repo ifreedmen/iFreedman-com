@@ -1,0 +1,1 @@
+iFreedmen original synthetic creative preview v0.2. Review assets and license status before public deployment. This zip deliberately excludes investment files, social account credentials and internal source registers. Do not imply certified commercial software or available investment securities.

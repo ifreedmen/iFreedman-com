@@ -1,0 +1,56 @@
+{
+  "id": "IF-CAV-001",
+  "unit": "decimal GB (1 GB=1,000,000,000 bytes)",
+  "total_budget_gb": 500,
+  "physical_reservation_created": false,
+  "root": "SET_AFTER_VERIFICATION",
+  "categories": [
+    {
+      "name": "product mockups & design templates",
+      "budget_gb": 100
+    },
+    {
+      "name": "video & motion",
+      "budget_gb": 100
+    },
+    {
+      "name": "photography & illustrations",
+      "budget_gb": 70
+    },
+    {
+      "name": "wordpress / nexter environments",
+      "budget_gb": 60
+    },
+    {
+      "name": "branding & stationery",
+      "budget_gb": 40
+    },
+    {
+      "name": "fonts / icons / systems",
+      "budget_gb": 20
+    },
+    {
+      "name": "presentations & campaigns",
+      "budget_gb": 20
+    },
+    {
+      "name": "research & metadata",
+      "budget_gb": 20
+    },
+    {
+      "name": "recovery & temporary space",
+      "budget_gb": 70
+    }
+  ],
+  "min_recovery": {
+    "independent_backup_required": true,
+    "reconstruction_test_required": true,
+    "no_delete_on_failed_recovery": true
+  },
+  "policy": {
+    "if_ebd": "retain authoritative outcome + evidence + recovery proof",
+    "ip_passport": "record source, revision, license, ownership, authorization",
+    "if_pr_001": "public representation requires claim maturity proof",
+    "resource_limits": "preserve host margin, verify physical capacity before writes"
+  }
+}

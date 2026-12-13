@@ -1,0 +1,602 @@
+[
+  {
+    "file": "00-ifreedmen-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifreedmen",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#00B58A",
+        "secondary": "#D5A95B",
+        "dark": "#081C1B"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "00-ifreedmen-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifreedmen",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#00B58A",
+        "secondary": "#D5A95B",
+        "dark": "#081C1B"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "00-ifreedmen-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifreedmen",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#00B58A",
+        "secondary": "#D5A95B",
+        "dark": "#081C1B"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "01-seminerd-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "seminerd",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#AD7CFF",
+        "secondary": "#CEFF4A",
+        "dark": "#181024"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "01-seminerd-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "seminerd",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#AD7CFF",
+        "secondary": "#CEFF4A",
+        "dark": "#181024"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "01-seminerd-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "seminerd",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#AD7CFF",
+        "secondary": "#CEFF4A",
+        "dark": "#181024"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "02-boltbolt-tech--business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "boltbolt tech™",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#FFE15C",
+        "secondary": "#4168FF",
+        "dark": "#0D1332"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "02-boltbolt-tech--social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "boltbolt tech™",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#FFE15C",
+        "secondary": "#4168FF",
+        "dark": "#0D1332"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "02-boltbolt-tech--poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "boltbolt tech™",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#FFE15C",
+        "secondary": "#4168FF",
+        "dark": "#0D1332"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "03-voltron-noir-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "voltron noir",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#FE656B",
+        "secondary": "#CBD5E1",
+        "dark": "#200C18"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "03-voltron-noir-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "voltron noir",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#FE656B",
+        "secondary": "#CBD5E1",
+        "dark": "#200C18"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "03-voltron-noir-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "voltron noir",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#FE656B",
+        "secondary": "#CBD5E1",
+        "dark": "#200C18"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "04-the-independent-freedman-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "the independent freedman",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#9C3F5F",
+        "secondary": "#F8E6D4",
+        "dark": "#2A151C"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "04-the-independent-freedman-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "the independent freedman",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#9C3F5F",
+        "secondary": "#F8E6D4",
+        "dark": "#2A151C"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "04-the-independent-freedman-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "the independent freedman",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#9C3F5F",
+        "secondary": "#F8E6D4",
+        "dark": "#2A151C"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "05-ifire-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifire",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#D97B43",
+        "secondary": "#F4C56C",
+        "dark": "#24150D"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "05-ifire-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifire",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#D97B43",
+        "secondary": "#F4C56C",
+        "dark": "#24150D"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "05-ifire-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "ifire",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#D97B43",
+        "secondary": "#F4C56C",
+        "dark": "#24150D"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "06-deepai-logistics-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "deepai logistics",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#FF974A",
+        "secondary": "#51C8DC",
+        "dark": "#10212E"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "06-deepai-logistics-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "deepai logistics",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#FF974A",
+        "secondary": "#51C8DC",
+        "dark": "#10212E"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "06-deepai-logistics-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "deepai logistics",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#FF974A",
+        "secondary": "#51C8DC",
+        "dark": "#10212E"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "07-40-acres---a-backhoe-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "40 acres & a backhoe",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#8CBF75",
+        "secondary": "#F2CA8C",
+        "dark": "#14281F"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "07-40-acres---a-backhoe-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "40 acres & a backhoe",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#8CBF75",
+        "secondary": "#F2CA8C",
+        "dark": "#14281F"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "07-40-acres---a-backhoe-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "40 acres & a backhoe",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#8CBF75",
+        "secondary": "#F2CA8C",
+        "dark": "#14281F"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "08-funding-forward--business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "funding forward™",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#58DDA7",
+        "secondary": "#95B7EE",
+        "dark": "#102423"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "08-funding-forward--social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "funding forward™",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#58DDA7",
+        "secondary": "#95B7EE",
+        "dark": "#102423"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "08-funding-forward--poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "funding forward™",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#58DDA7",
+        "secondary": "#95B7EE",
+        "dark": "#102423"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "09-blacque-tech-business.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "blacque.tech",
+      "format": "business",
+      "style": "orbit",
+      "message": "build",
+      "palette": {
+        "primary": "#52BBFF",
+        "secondary": "#D2D8F2",
+        "dark": "#0A0D17"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "09-blacque-tech-social.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "blacque.tech",
+      "format": "social",
+      "style": "grid",
+      "message": "reuse",
+      "palette": {
+        "primary": "#52BBFF",
+        "secondary": "#D2D8F2",
+        "dark": "#0A0D17"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  },
+  {
+    "file": "09-blacque-tech-poster.svg",
+    "recipe": {
+      "schema": "if-cav-recipe/v0.1",
+      "generator": "if-cps-001-svg-v0.1",
+      "brand": "blacque.tech",
+      "format": "poster",
+      "style": "stack",
+      "message": "advance",
+      "palette": {
+        "primary": "#52BBFF",
+        "secondary": "#D2D8F2",
+        "dark": "#0A0D17"
+      },
+      "source": "original parameterized SVG master",
+      "license_status": "ORIGINAL_TEMPLATE__BRAND_RIGHTS_UNVERIFIED",
+      "publication_authorized": false,
+      "reconstruction_verified": false
+    }
+  }
+]
