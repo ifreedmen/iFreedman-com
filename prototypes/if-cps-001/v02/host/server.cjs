@@ -1,7 +1,7 @@
 /* IF-CPS-001 offline preview server; loopback only; zero dependencies; public directory only. */
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
-const publicRoot=fs.realpathSync(path.join(__dirname,'..','public'));
+const publicRoot=fs.realpathSync(path.join(__dirname,'..','web'));
 const mediaTypes={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.json':'application/json; charset=utf-8','.webp':'image/webp'};
 function resolvePath(url){
  const raw=decodeURIComponent(new URL(url,'http://127.0.0.1').pathname);

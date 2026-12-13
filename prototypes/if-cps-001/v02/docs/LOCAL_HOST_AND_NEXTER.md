@@ -30,7 +30,7 @@ Extract this internal source bundle to a private directory **outside any publicl
 
 ```powershell
 cd path\to\ifreedmen_cps_v02
-node .\scripts\server.cjs
+node .\host\server.cjs
 ```
 
 Open `http://127.0.0.1:8765` on the same Windows machine. The source server binds to `127.0.0.1`, serves only `public/`, rejects private investment files, and prohibits path traversal. It requires no WP installation, additional paid services, or external APIs.
@@ -60,3 +60,5 @@ The existing `ifreedmen/iFreedman-com` repository README mandates the official f
 ## Verification receipts required before production
 
 Host disk scan and before/after bytes, exact plugin hashes, WordPress and Nexter versions, import checklist, accessibility QA, backup and independent recovery, rights/ownership gates, current connection permissions, no-orphan graph and independent reviewer signoff.
+
+The downloadable internal package uses `scripts/server.cjs` and `public/`; this GitHub review source tree uses `host/server.cjs` and `web/`. Both variants are loopback-only and intentionally do not expose the private investor room.
